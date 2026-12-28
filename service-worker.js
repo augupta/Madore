@@ -5,7 +5,10 @@ const FILES_TO_CACHE = [
   "./index.html",
   "./style.css",
   "./script.js",
-  "./manifest.json"
+  "./manifest.json",
+  "./service-worker.js",
+  "./pdf-tools.html",
+  "./pdf-tools.js"
 ];
 
 // Install and cache Madore files
