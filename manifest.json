@@ -1,0 +1,11 @@
+{
+  "name": "Madore - All Tools in One Place",
+  "short_name": "Madore",
+  "description": "Your everyday toolkit in one place.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f6fb",
+  "theme_color": "#101d3a",
+  "orientation": "portrait"
+}
