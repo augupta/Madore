@@ -1,4 +1,4 @@
-const CACHE_NAME = "madore-v2";
+const CACHE_NAME = "madore-v3";
 
 const FILES_TO_CACHE = [
   "./",
