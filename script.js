@@ -30,7 +30,9 @@ function showCategories(items) {
 
     card.addEventListener("click", () => {
       if (category.name === "PDF & Documents") {
-        window.location.href = "pdf-tools.html";
+        window.location.assign(
+          "https://augupta.github.io/Madore/pdf-tools.html"
+        );  
       } else {
         alert(category.name + " tools are coming soon!");
       }
