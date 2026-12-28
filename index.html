@@ -52,5 +52,14 @@
   <footer>© 2026 Madore. All rights reserved.</footer>
 
   <script src="script.js"></script>
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./service-worker.js")
+          .then(() => console.log("Madore offline mode activated"))
+          .catch(error => console.error("Service worker error:", error));
+      });
+    }
+</script>
 </body>
 </html>
