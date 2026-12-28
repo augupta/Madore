@@ -1,1 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101d3a">
+  <title>Madore – All Tools in One Place</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
+  <header>
+    <h1>Madore<span>.</span></h1>
+    <button id="themeToggle">🌙</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="tagline">YOUR EVERYDAY TOOLKIT</p>
+      <h2>Everything you need.<br>One simple platform.</h2>
+      <p>Smart tools to make your everyday work easier.</p>
+      <input type="search" id="searchInput"
+        placeholder="Search for a tool or category...">
+    </section>
+
+    <section class="stats">
+      <div><strong>50</strong><span>Tools planned</span></div>
+      <div><strong>10</strong><span>Categories</span></div>
+      <div><strong>Free</strong><span>To get started</span></div>
+    </section>
+
+    <section class="section">
+      <h2>Explore Categories</h2>
+      <div id="categoryGrid" class="category-grid"></div>
+    </section>
+
+    <section class="section" id="files">
+      <h2>My Files</h2>
+      <p>Your personal file space is coming soon.</p>
+    </section>
+
+    <p class="offline-note">Madore is being built with offline access in mind.</p>
+  </main>
+
+  <nav class="bottom-nav">
+    <a href="#">Home</a>
+    <a href="#files">My Files</a>
+    <a href="#categories">Tools</a>
+  </nav>
+
+  <footer>© 2026 Madore. All rights reserved.</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
