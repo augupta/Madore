@@ -29,7 +29,11 @@ function showCategories(items) {
     `;
 
     card.addEventListener("click", () => {
-      alert(category.name + " tools are coming soon!");
+      if (category.name === "PDF & Documents") {
+        window.location.href = "pdf-tools.html";
+      } else {
+        alert(category.name + " tools are coming soon!");
+      }
     });
 
     grid.appendChild(card);
