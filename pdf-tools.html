@@ -1,0 +1,255 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101d3a">
+  <title>Document Studio - Madore</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    .studio-header {
+      padding: 25px 20px;
+      background: linear-gradient(135deg,#101d3a,#294d86);
+      color: white;
+    }
+
+    .studio-header a {
+      color: #c5d9ff;
+      text-decoration: none;
+    }
+
+    .studio-header h2 {
+      font-size: 29px;
+      margin: 22px 0 10px;
+    }
+
+    .studio-content {
+      max-width: 1100px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    .studio-content h2 {
+      margin: 25px 0 15px;
+    }
+
+    .studio-grid {
+      display: grid;
+      grid-template-columns: repeat(2,1fr);
+      gap: 13px;
+    }
+
+    .studio-card {
+      background: var(--card);
+      color: var(--text);
+      border: 1px solid #e1e6ef;
+      border-radius: 15px;
+      padding: 18px 12px;
+      text-align: left;
+    }
+
+    .studio-card .emoji {
+      font-size: 27px;
+      display: block;
+      margin-bottom: 10px;
+    }
+
+    .studio-card h3 {
+      font-size: 14px;
+      margin-bottom: 7px;
+    }
+
+    .studio-card p {
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.5;
+    }
+
+    .upload-area {
+      background: var(--card);
+      border: 2px dashed #8da8d2;
+      border-radius: 16px;
+      padding: 25px 15px;
+      text-align: center;
+      margin: 20px 0;
+    }
+
+    .upload-area input {
+      max-width: 100%;
+      margin-top: 15px;
+    }
+
+    .size-panel {
+      background: var(--card);
+      border-radius: 15px;
+      padding: 18px;
+      margin-top: 20px;
+    }
+
+    .size-panel input,
+    .size-panel select {
+      padding: 12px;
+      border: 1px solid #ccd4e2;
+      border-radius: 9px;
+      margin: 8px 5px 8px 0;
+      max-width: 150px;
+    }
+
+    .studio-button {
+      background: #1d3768;
+      color: white;
+      padding: 12px 18px;
+      border-radius: 9px;
+      margin-top: 12px;
+    }
+
+    @media(min-width:700px) {
+      .studio-grid {
+        grid-template-columns: repeat(4,1fr);
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Madore<span>.</span></h1>
+  <button id="themeToggle">🌙</button>
+</header>
+
+<section class="studio-header">
+  <a href="index.html">← Back to Home</a>
+  <h2>Document Studio</h2>
+  <p>Edit, convert, organize and compress your files in one place.</p>
+</section>
+
+<main class="studio-content">
+
+  <h2>Choose a tool</h2>
+
+  <div class="studio-grid">
+
+    <div class="studio-card">
+      <span class="emoji">🖼️</span>
+      <h3>Image to PDF</h3>
+      <p>Convert images into PDF documents.</p>
+    </div>
+
+    <div class="studio-card">
+      <span class="emoji">📷</span>
+      <h3>PDF to Image</h3>
+      <p>Convert PDF pages into images.</p>
+    </div>
+
+    <div class="studio-card">
+      <span class="emoji">📚</span>
+      <h3>Merge PDF</h3>
+      <p>Combine multiple PDF files.</p>
+    </div>
+
+    <div class="studio-card">
+      <span class="emoji">✂️</span>
+      <h3>Split PDF</h3>
+      <p>Separate pages from a PDF.</p>
+    </div>
+
+    <div class="studio-card">
+      <span class="emoji">🗜️</span>
+      <h3>Compress PDF</h3>
+      <p>Reduce PDF file size.</p>
+    </div>
+
+    <div class="studio-card">
+      <span class="emoji">🔄</span>
+      <h3>Rotate PDF</h3>
+      <p>Rotate PDF pages.</p>
+    </div>
+
+    <div class="studio-card">
+      <span class="emoji">📑</span>
+      <h3>Organize PDF</h3>
+      <p>Reorder, remove and arrange pages.</p>
+    </div>
+
+    <div class="studio-card">
+      <span class="emoji">✍️</span>
+      <h3>PDF Signature</h3>
+      <p>Add your signature to PDF files.</p>
+    </div>
+
+  </div>
+
+  <h2>Edit and Convert Files</h2>
+
+  <div class="upload-area">
+    <h3>📂 Select a file</h3>
+    <p>PDF, Word, images, text and other supported formats</p>
+    <input type="file" id="fileInput">
+    <p id="fileInfo"></p>
+  </div>
+
+  <div class="studio-grid">
+
+    <div class="studio-card">
+      <span class="emoji">📝</span>
+      <h3>PDF Editor</h3>
+      <p>Edit PDF text, images and pages where supported.</p>
+    </div>
+
+    <div class="studio-card">
+      <span class="emoji">📃</span>
+      <h3>Word Editor</h3>
+      <p>Edit DOC and DOCX documents.</p>
+    </div>
+
+    <div class="studio-card">
+      <span class="emoji">🖼️</span>
+      <h3>Image Editor</h3>
+      <p>Crop, resize and adjust images.</p>
+    </div>
+
+    <div class="studio-card">
+      <span class="emoji">⌨️</span>
+      <h3>Text Editor</h3>
+      <p>Edit and format text files.</p>
+    </div>
+
+  </div>
+
+  <h2>Universal File Converter</h2>
+
+  <div class="size-panel">
+    <p>Choose your desired output format in the next conversion step.</p>
+    <p>Supported formats will depend on the selected file and available converter.</p>
+  </div>
+
+  <h2>Custom File Size</h2>
+
+  <div class="size-panel">
+    <p>Set your preferred output size:</p>
+
+    <input type="number" id="targetSize"
+      placeholder="Enter size" min="1">
+
+    <select id="sizeUnit">
+      <option value="KB">KB</option>
+      <option value="MB">MB</option>
+    </select>
+
+    <p>We'll aim for your selected size while preserving quality as much as possible.</p>
+  </div>
+
+  <p class="offline-note">
+    🔒 Your files will be processed locally wherever technically possible.
+  </p>
+
+</main>
+
+<script src="script.js"></script>
+<script src="pdf-tools.js"></script>
+
+</body>
+</html>
