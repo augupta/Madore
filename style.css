@@ -220,3 +220,15 @@ body.dark .stats strong {
     margin: auto;
   }
 }
+
+.logo-link {
+  text-decoration: none;
+  color: inherit;
+  display: inline-block;
+  cursor: pointer;
+}
+
+.logo-link h1 {
+  margin: 0;
+  color: inherit;
+}
